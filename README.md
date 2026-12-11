@@ -8,6 +8,8 @@ Native Windows apps in C++ · motion-first web apps · music and visual tools
 
 **[🚡 Portfolio: ride the ropeway up to Nathu La →](https://apurvdas.github.io/)**
 
+**Download my CV** · [QA Tester (PDF)](https://apurvdas.github.io/cv/Apurv-Das-QA-Tester.pdf) · [AI-Assisted Developer (PDF)](https://apurvdas.github.io/cv/Apurv-Das-AI-Assisted-Developer.pdf)
+
 </div>
 
 ---
