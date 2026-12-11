@@ -50,6 +50,11 @@ A motion-first community recipe site, with animation at the centre of the design
 
 ### 🛠️ Windows tools
 
+**[DasIDM](https://github.com/ApurvDas/dasidm)** · Rust · Tauri · Svelte  
+A Windows download manager for files, videos and torrents. Pause a download and resume where you left off, or choose which files to keep from a torrent. The Firefox add-on opens DasIDM when you start a download, even if the app is closed.
+
+[Download for Windows](https://github.com/ApurvDas/dasidm/releases/latest) · [Firefox add-on](https://addons.mozilla.org/firefox/addon/9c9e5ee628b94892b981/)
+
 **[Unigen Manager](https://github.com/ApurvDas/unigen-manager)** · Python
 A Wi-Fi 6 and Bluetooth manager for the Unigen USB dongle and MediaTek cards, with a dark UI, live charts and an always-on tray widget.
 
